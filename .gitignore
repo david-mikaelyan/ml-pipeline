@@ -226,3 +226,5 @@ anaconda_projects/
 model.pkl
 
 mlruns/
+
+mlflow.db
