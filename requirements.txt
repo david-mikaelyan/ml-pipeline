@@ -8,3 +8,5 @@ pydantic
 mlflow
 
 pytest
+
+httpx2
